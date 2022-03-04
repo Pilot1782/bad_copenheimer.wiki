@@ -9,10 +9,11 @@ Download the source code and unzip or clone the repository.
 Go to [Discord Dev Portal](https://discord.com/developers/applications) and create a new discord bot or using another bot and copy the bot token.
 
 **3:**
+### Setup
 Run setup.py by 
 >python3 setup.py
 
-or by double clicking. Fillout the requested information and you should be ready to run.
+or by double clicking. Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values
 
 **4:**
 ### Running the bot:
