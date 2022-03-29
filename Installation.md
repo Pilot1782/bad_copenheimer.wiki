@@ -1,0 +1,27 @@
+## Installation 
+
+**1:**
+Download the source code and unzip or clone the repository.
+
+**2:**
+Go to [Discord Dev Portal](https://discord.com/developers/applications) and create a new discord bot or using another bot and copy the bot token.
+
+**3:**
+### Setup
+Run setup.py by 
+>python3 setup.py
+
+or by double clicking. Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values
+
+**4:**
+### Running the bot:
+>python3 dis-bot.pyw
+>Or Double clicking dis-bot.pyw
+
+**5:**
+### In Discord:
+Run `!help` to get a list of all commands.
+
+### Linux users with masscan enabled.
+
+For masscan to execute properly, you must run dis-bot.pyw as root, if you are uncomfortable with this, disable masscan or go through the source code in your folder.
