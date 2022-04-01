@@ -18,6 +18,10 @@ or by double clicking. Fill out the requested information and you should be read
 >python3 dis-bot.pyw
 >Or Double clicking dis-bot.pyw
 
+#### Linux Users Using Masscan
+
+Masscan requires root access to run thus meaning that the bot needs root privliges, if you are not comfortable running a bot you downloaded from the internet with the highest level of privaliges, install java 8 or later and use qubo scanner instead.
+
 **5:**
 ### In Discord:
 Run `!help` to get a list of all commands.
