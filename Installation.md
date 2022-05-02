@@ -11,7 +11,7 @@ Go to [Discord Dev Portal](https://discord.com/developers/applications) and crea
 Run setup.py by 
 >python3 setup.py
 
-or by double clicking. Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values, if you are wondering what all of the settings are, check out the [Settings Page.](https://www.github.com/Pilot1782/wiki/settings)
+or by double clicking. Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values, if you are wondering what all of the settings are, check out the [Settings Page.](https://github.com/Pilot1782/bad_copenheimer/wiki/Settings)
 
 **4:**
 ### Running the bot:
