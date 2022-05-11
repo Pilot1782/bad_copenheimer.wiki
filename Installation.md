@@ -24,4 +24,4 @@ Masscan requires root access to run thus meaning that the bot needs root privlig
 
 **5:**
 ### In Discord:
-Run `!help` to get a list of all commands.
+Run `/help` to get a list of all commands.
