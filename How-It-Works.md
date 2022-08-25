@@ -7,6 +7,7 @@ This is the main file and what you run when starting the bot. It uses custom met
 ## funcs.py
 
 All of the custom methods are stored here to increase readability in the main files.
+This has turned into a black box with several unused functions.
 
 ## stopper.pyw
 
