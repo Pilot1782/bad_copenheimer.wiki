@@ -13,6 +13,8 @@ Run setup.py by
 
 or by double clicking. Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values, if you are wondering what all of the settings are, check out the [Settings Page.](https://github.com/Pilot1782/bad_copenheimer/wiki/Settings)
 
+To verify your installation open `settings.json` and check that all of the variables are correct. Then open `.env` (this may be hidden) and verify the path is correct.
+
 **4:**
 ### Running the bot:
 >python3 dis-bot.pyw
