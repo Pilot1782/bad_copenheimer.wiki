@@ -8,6 +8,7 @@
 
 run `python3.x -n pip install {failed package}`
 
+-----
 
 `No such file or directory ______`
 
@@ -15,6 +16,8 @@ run `python3.x -n pip install {failed package}`
 
 Make sure the paths defined in `.env` and `settings.json` are correct.
 Make sure if you are running this from a terminal that the terminal is in the correct directory or that the supplied directory is correct.
+
+-----
 
 ```Unclosed Client Session
 ...```
