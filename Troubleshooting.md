@@ -19,8 +19,10 @@ Make sure if you are running this from a terminal that the terminal is in the co
 
 -----
 
-```Unclosed Client Session
-...```
+```
+Unclosed Client Session
+...
+```
 
 ### Usual Fix
 
