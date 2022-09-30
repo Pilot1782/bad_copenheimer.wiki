@@ -27,3 +27,21 @@ Unclosed Client Session
 ### Usual Fix
 
 This shows when the given path is incorrect or when the bot token is left as default or an incorrect value.
+
+-----
+
+# General environment variable issues
+
+`.env` not in project folder
+
+### Usual Fix
+
+Try enabling hidden files/folders and if all else fails download the file from the repo [here](https://raw.githubusercontent.com/Pilot1782/bad_copenheimer/main/.env)
+
+-----
+
+Enviroment variables are not what I defined in the `.env` file
+
+### Working Fix
+
+This is currently fix [here](https://github.com/Pilot1782/bad_copenheimer/discussions/64), copy the code and run it as specified.
