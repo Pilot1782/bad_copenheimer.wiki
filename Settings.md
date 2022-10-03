@@ -3,12 +3,13 @@
 The settings are located in the `settings.json` file and formatted in json. 
 
 Ex:
-
-"word variable":"string",
-
-"number variable":1234,
-
-"boolean variable":true
+```
+{
+    "word variable":"string",
+    "number variable":1234,
+    "boolean variable":true
+}
+```
 
 # TOKEN
 
