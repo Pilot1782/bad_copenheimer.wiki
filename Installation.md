@@ -3,6 +3,7 @@
 **1: Bot Setup**
 
 Go to [Discord Dev Portal](https://discord.com/developers/applications) and create a new discord bot or using another bot and copy the bot token.
+
 -----
 **2: File Setup**
 
