@@ -33,3 +33,37 @@ This contains all of the settings for the bot.
 ## Others
 
 Other files are used for certain packages like poetry (pyproject.toml/poetry.lock) or for github (.github)
+
+
+# Actually How It Works
+
+Dis-bot being the main bot initializes funcs.py and importing it to use its classes and import any needed packages 
+Then defines all of the variables needed
+
+Below about `line 60`
+
+A small check for linux users who are using masscan as it requires root
+
+Below about `line 78`
+
+Defining all discord commands:
+- server_scan
+    - uses the provided ipv4 range and tests them for standard minecraft responses then appends them to the json list
+- status
+    - pings the provided ipv4/hostname to get information about it
+- help
+    - info about the commands
+
+Below about `line 262`
+
+Small error handling
+
+Define startup for use with multiprocessing
+
+Below about `line 280`
+
+Print some debugging info
+
+Start the discord bot and the discord shutdown bot
+
+Error Handling
