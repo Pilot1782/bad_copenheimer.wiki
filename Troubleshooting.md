@@ -40,8 +40,14 @@ Try enabling hidden files/folders and if all else fails download the file from t
 
 -----
 
-Enviroment variables are not what I defined in the `.env` file
+Environment variables are not what I defined in the `.env` file
 
 ### Working Fix
 
 This is currently fix [here](https://github.com/Pilot1782/bad_copenheimer/discussions/64), copy the code and run it as specified.
+
+-----
+
+# Nothing here works
+
+In this case you should try to use the dev-build branch and most of the common problems will be fixed but waiting for it to be tested before getting pushed into main, dev-builds also has more developmental features that can be enabled with the testing flag in the settings.
