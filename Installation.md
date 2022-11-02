@@ -15,7 +15,7 @@ Run setup.py by
 
 or by double clicking. 
 
-Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values, if you are wondering what all of the settings are, check out the [Settings Page.](https://github.com/Pilot1782/bad_copenheimer/wiki/Settings)
+Fill out the requested information and you should be ready to run. If you want to change other defaults, such as timeout, or ip ranges, edit "settings.json" and edit the corresponding values, if you are wondering what all of the settings are, check out the [Settings Page](https://github.com/Pilot1782/bad_copenheimer/wiki/Settings), if you are uncomfortable with working with json files, you can edit the file [here](https://jsonformatter.org/json-editor) and after editing the values on the right, hit the left arrow in the center panel and copy the json into you settings file.
 
 ### Verify
 
