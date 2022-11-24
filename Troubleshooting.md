@@ -6,7 +6,7 @@
 
 ### Usual fix
 
-run `python3.x -n pip install {failed package}`
+run `python3.x -m pip install {failed package}`
 
 -----
 
@@ -51,3 +51,5 @@ This is currently fix [here](https://github.com/Pilot1782/bad_copenheimer/discus
 # Nothing here works
 
 In this case you should try to use the dev-build branch and most of the common problems will be fixed but waiting for it to be tested before getting pushed into main, dev-builds also has more developmental features that can be enabled with the testing flag in the settings.
+
+If all else fails and your issue is not solved, follow [this issue](https://github.com/Pilot1782/bad_copenheimer/issues/92) to create an issue in which I can help.
