@@ -11,7 +11,7 @@ Go to [MongoDB Setup wiki](https://github.com/Pilot1782/bad_copenheimer/wiki/Mon
 -----
 **2: File Setup**
 
-Download the source code and unzip or clone the repository.
+Download the source code and unzip or clone the repository found [here](https://github.com/Pilot1782/bad_copenheimer/archive/refs/heads/dev-builds.zip).
 
 ### Setup
 
