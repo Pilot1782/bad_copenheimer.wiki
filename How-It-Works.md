@@ -1,69 +1,37 @@
 # Files
 
-## dis-bot.pyw
+## Libraries
 
-This is the main file and what you run when starting the bot. It uses custom methods from funcs.py and handles discord integration and bot commands.
+### `funcs.py`
 
-## funcs.py
+This contains almost all important functions. A lot of them are unused but if you wanna go through, delete them and create a pull request, please do but make sure the bot still works.
 
-All of the custom methods are stored here to increase readability in the main files.
-This has turned into a black box with several unused functions.
+### `chat.py`
 
-## stopper.pyw
+This is a modified script from quarry that joins a server and lists the online players, it has been modified to be run as a function.
 
-This is what will allow you to cancel a scan without killing the python process through taskmanager or taskkill.
+----
 
-## setup.py
+## Main scripts
 
-This sets up the settings and imports the needed packages.
-After it finishes it will create setup_done.yay
+### `mongoBot.pyw`
 
-## setup_done.yay
+This is the discord bot that acts as a fancy wrapper for your database.
 
-This file is used by the setup script to determine if it needs to import packages. Removing this will not break the main bot but running the setup script again will import the packages and create the file again.
+### `scanCore.py`
 
-## log.txt
+This is the scanner that expands your database. It works somewhat efficiently but it can be improved.
 
-This is the log and will consist of any error that occur, it includes the timestamp of the error and the full output.
+#### Acquiring the initial servers
 
-## settings.json
+The bot scans a small (/16) range of ips and adds any ips that respond to port 25565 to a que which is parsed through and checked with mcstatus.
 
-This contains all of the settings for the bot.
+#### Checking active ips
 
-## Others
+Using mcstatus, the scanner gets some information about servers like players online, version etc. which is added to the database.
 
-Other files are used for certain packages like poetry (pyproject.toml/poetry.lock) or for github (.github)
+----
 
+## Other
 
-# Actually How It Works
-
-Dis-bot being the main bot initializes funcs.py and importing it to use its classes and import any needed packages 
-Then defines all of the variables needed
-
-Below about `line 60`
-
-A small check for linux users who are using masscan as it requires root
-
-Below about `line 78`
-
-Defining all discord commands:
-- server_scan
-    - uses the provided ipv4 range and tests them for standard minecraft responses then appends them to the json list
-- status
-    - pings the provided ipv4/hostname to get information about it
-- help
-    - info about the commands
-
-Below about `line 262`
-
-Small error handling
-
-Define startup for use with multiprocessing
-
-Below about `line 280`
-
-Print some debugging info
-
-Start the discord bot and the discord shutdown bot
-
-Error Handling
+### They don't really matter
