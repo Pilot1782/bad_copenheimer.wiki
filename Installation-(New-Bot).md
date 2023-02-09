@@ -44,6 +44,8 @@ In `privVars.py` you can add a few additional variables to control how the scann
     * This is the maximum number of independent scanning threads the script uses, increasing this will make your scanner much faster at the expense of your system's performance.
 * `useWebHook= False`
     * This is a *legacy* feature that send a message to the webhook each time a server is added to the database, if this is off, you can leave the `DISCORD_WEBHOOK` variable as the default ie: `DSICORD_WEBHOOK= ""`.
+* `autoRestart = False`
+    * This is for when you have a bot that should continually restart if it crashes, this is disabled by default.
 
 ## **Running the scanner**
 
