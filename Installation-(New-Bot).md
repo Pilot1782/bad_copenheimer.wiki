@@ -46,6 +46,8 @@ In `privVars.py` you can add a few additional variables to control how the scann
     * This is a *legacy* feature that send a message to the webhook each time a server is added to the database, if this is off, you can leave the `DISCORD_WEBHOOK` variable as the default ie: `DSICORD_WEBHOOK= ""`.
 * `autoRestart = False`
     * This is for when you have a bot that should continually restart if it crashes, this is disabled by default.
+* `masscan_search_path = '...','...'`
+    * This is the variable that should hold your masscan executable, ie: `'C:\\tmp\\','C:\\tmp\\masscan64.exe'`
 
 ## **Running the scanner**
 
