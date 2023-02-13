@@ -61,3 +61,7 @@ Use `scanCore.py` to scan and add to the database.
 ## **Running the Discord Bot**
 
 Use `mongoBot.pyw` and have fun in discord.
+
+## **Continuous running of either the scanner or discord bot**
+
+Use and setup [this script](https://github.com/Pilot1782/bad_copenheimer/discussions/106).
