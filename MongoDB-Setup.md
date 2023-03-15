@@ -15,4 +15,4 @@ Then select `Connect`>`MongoDB Drivers`>`Driver` (select python)>`Version` (sele
 ----
 **2: Setup the bot**
 
-Paste the new link into ```    MONGO_URL = "mongodb+srv://..."``` in line 16, and make sure the token is replaced as well.
+Paste the new link into ```MONGO_URL = "LINK GOES HERE"``` in privVars.py
