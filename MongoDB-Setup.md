@@ -1,11 +1,11 @@
-**1: Mongodb Website Setup**
+# **1: Mongodb Website Setup**
 
 Go to [mongodb](https://www.mongodb.com/) and select `Create`, follow the instruction until you are back at the dashboard.
 
 ![Dashboard.](https://raw.githubusercontent.com/Pilot1782/bad_copenheimer/doc-resources/Screenshot%202022-12-16%2012.13.53%20PM.png)
 
 ----
-**2: Connect to the cluster**
+# **2: Connect to the cluster**
 
 Then select `Connect`>`MongoDB Drivers`>`Driver` (select python)>`Version` (select the correct version)>Copy the text provided and replace `<password>` with your password.
 
@@ -13,6 +13,6 @@ Then select `Connect`>`MongoDB Drivers`>`Driver` (select python)>`Version` (sele
 
 
 ----
-**2: Setup the bot**
+# **3: Paste The Link**
 
 Paste the new link into ```MONGO_URL = "LINK GOES HERE"``` in privVars.py
