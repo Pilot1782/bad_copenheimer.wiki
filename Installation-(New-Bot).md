@@ -48,6 +48,9 @@ In `privVars.py` you can add a few additional variables to control how the scann
     * This is for when you have a bot that should continually restart if it crashes, this is disabled by default.
 * `masscan_search_path = '...','...'`
     * This is the variable that should hold your masscan executable, ie: `'C:\\tmp\\','C:\\tmp\\masscan64.exe'`
+* `allowJoin = False`
+    * This is whether or not to allow people to select the join button and test if a server is whitelisted.
+    * *Note:* you will have to have js installed and run `npm install mineflayer`
 
 ## **Running the scanner**
 
