@@ -1,3 +1,5 @@
+# WARNING: This installation guide is depreciated! Use [this guide](https://github.com/Pilot1782/bad_copenheimer/wiki/Installation-(New-Bot)) for the new bot.
+
 ## Installation 
 
 **1: Bot Setup**
