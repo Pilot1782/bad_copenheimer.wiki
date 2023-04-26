@@ -4,13 +4,9 @@ Thank you for using our bot! We take your privacy very seriously, and we want to
 
 ## Information We Collect
 
-Our bot is designed to scan servers and collect information about them, including data such as server names, channels, and members. This information is stored securely on our servers and is used to provide you with the best possible experience using our bot.
+Our bot is designed to scan Minecraft servers and collect information about them, including data such as host information, version, players in the server at the time of scanning and description. This information is stored securely on our servers and is used to provide you with the best possible experience using our bot.
 
 We want to make it clear that we do not collect any information about individual users who interact with our bot. This means that we do not store any personal information about the Discord user who invokes a command.
-
-## How We Use Your Information
-
-We use the information we collect to improve our bot and to provide you with a better experience. This may include using your data to develop new features, to troubleshoot technical issues, or to analyze usage patterns.
 
 ## Keeping Your Data Safe
 
@@ -18,7 +14,7 @@ We take the security of your data very seriously. We have implemented a range of
 
 ## Your Rights
 
-You have the right to request access to the information we hold about you at any time. You also have the right to ask us to delete your data or to restrict its use. If you have any questions or concerns about how we handle your data, please don't hesitate to contact us.
+You have the right to request access to the information we hold about you at any time. You also have the right to ask us to delete your data or to restrict its use. If your server if found in the database and you want to have it removed, please contact Pilot1782#6781 to request a deletion. If you have any questions or concerns about how we handle your data, please don't hesitate to contact us.
 
 ## Changes to Our Privacy Policy
 
