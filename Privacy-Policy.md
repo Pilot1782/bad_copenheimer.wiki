@@ -4,7 +4,7 @@ Thank you for using our bot! We take your privacy very seriously, and we want to
 
 ## Information We Collect
 
-Our bot is designed to scan Minecraft servers and collect information about them, including data such as host information, version, players in the server at the time of scanning and description. This information is stored securely on our servers and is used to provide you with the best possible experience using our bot.
+Our bot is designed to scan Minecraft servers and collect information about them, including data such as host information, version, players in the server at the time of scanning and description. This information is stored securely on our servers and is used to provide you with the best possible experience using our bot. If any error occurs when requesting a server, the bot may temporarily log your user id for troubleshooting purposes, these logs are cleared daily or at the request of any user.
 
 We want to make it clear that we do not collect any information about individual users who interact with our bot. This means that we do not store any personal information about the Discord user who invokes a command.
 
