@@ -16,3 +16,12 @@ Then select `Connect`>`MongoDB Drivers`>`Driver` (select python)>`Version` (sele
 # **3: Paste The Link**
 
 Paste the new link into ```MONGO_URL = "LINK GOES HERE"``` in privVars.py
+
+----
+# **4: Network Access**
+
+In the database deployments page, on the left menu select `Network Access`:
+
+![Select the button on the left](https://raw.githubusercontent.com/Pilot1782/bad_copenheimer/doc-resources/Screenshot%202023-05-06%20131827.png)
+
+Then select `ADD IP ADDRESS` and enter your WAN ip address.
